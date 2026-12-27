@@ -80,7 +80,7 @@ All five modules live in one connected application sharing realistic Bangladeshi
 ## 4. How is the website run and tested? (One example per problem)
 
 ### Option A: Live Demo (Fastest)
-Open the live link: **https://ais-pre-w6rkdm4mjdxzn2nbol3ly3-163375091646.asia-southeast1.run.app**
+Open the live link: **https://untitled-966396241952.asia-south1.run.app**
 
 Click **Launch App / Sign in** using the built-in sample workspace (or register a new account). No passwords or personal keys are stored in this README.
 
