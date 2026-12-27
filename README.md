@@ -2,7 +2,7 @@
 
 **BizMate** is a single, unified business operations web application built for small and mid-sized retail and wholesale businesses in Bangladesh (in BDT `৳`). It solves all five critical business problems from the **Hackathon Week 1: Question and Rulebook** inside one connected dashboard.
 
-- **Live Demo:** https://ais-pre-w6rkdm4mjdxzn2nbol3ly3-163375091646.asia-southeast1.run.app
+- **Live Demo:** https://untitled-966396241952.asia-south1.run.app
 - **GitHub Repository:** https://github.com/sabihaesha847-rgb/BizMate
 
 ---
