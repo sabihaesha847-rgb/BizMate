@@ -1,20 +1,13 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# BizMate
 
-# Run and deploy your AI Studio app
+Modern business management platform for retail and wholesale teams in Bangladesh (BDT ৳).
 
-This contains everything you need to run your app locally.
+## Core Modules
+- **Finance & Invoices:** Track invoices, detect overdue balances, record partial payments, and export CSV reports.
+- **Inventory Management:** Monitor product stock with thumbnails, image upload, and automatic reorder alerts.
+- **Pricing Calculator:** Calculate recommended selling prices, break-even points, and profitability scenarios.
+- **Sales & Leads Pipeline:** Track leads, upcoming follow-ups, and convert deals straight into invoices.
+- **Customer Support:** Search/filter customer complaints, review summaries, and draft responses.
 
-View your app in AI Studio: https://ai.studio/apps/cd641b77-1fc5-402d-aed5-683055f1ff93
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Tech Stack
+React, TypeScript, Vite, Tailwind CSS, Recharts, TanStack Table, Express, and Supabase (Auth, PostgreSQL, Storage).
