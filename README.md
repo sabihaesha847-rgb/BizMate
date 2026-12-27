@@ -99,3 +99,35 @@ npm run dev
 # 4. Type-check and build for production
 npm run lint
 npm run build
+## 5. Limitations
+
+- AI-generated customer replies may require human review before sending.
+- AI features depend on API availability and usage limits.
+- Local demo mode does not provide the same reliability as a production database.
+- Business calculations depend on accurate user-provided information.
+- Advanced payment gateway and external accounting integrations are not currently available.
+
+## 6. Future Improvements
+
+- Integration with local payment services such as bKash and Nagad.
+- Automated invoice reminders through SMS and email.
+- Advanced inventory demand forecasting.
+- More detailed business analytics and reporting.
+- Multi-user roles and permission management.
+- Mobile application support.
+- Improved AI-powered sales and customer insights.
+
+## 7. Security and Data Privacy
+
+- Sensitive API keys are stored in environment variables.
+- Supabase Row Level Security (RLS) should protect user-specific data.
+- No real customer passwords or personal information should be included in demo data.
+- AI-generated customer replies should be reviewed before sending.
+
+## 8. Conclusion
+
+BizMate brings five essential business management solutions together in one platform: Finance, Inventory, Pricing, Sales, and Customer Support.
+
+It aims to help small and medium-sized businesses in Bangladesh manage daily operations, reduce common business challenges, and make better decisions through a unified and user-friendly system.
+
+**One Platform. Five Critical Business Problems. Smarter Business Management.**
